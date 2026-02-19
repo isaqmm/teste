@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    color: white;
+  }
+  
+  /* Canvas ocupa a tela inteira */
+  #rain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+  }
+  
+  /* Conteúdo acima da chuva */
+  .content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    top: 40%;
+    transform: translateY(-50%);
+  }
+  
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 50
+    px;
+  }
+  
+  p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+  }
+  
